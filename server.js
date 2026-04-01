@@ -5,7 +5,7 @@ const { port } = require('./src/config/env');
 const start = async () => {
   try {
     await connectDB();
-    app.listen(port, () => {
+    app.listen(port, '0.0.0.0', () => {
       console.log(`Server running on port ${port}`);
     });
   } catch (error) {
